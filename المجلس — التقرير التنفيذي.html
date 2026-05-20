@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<!-- saved from url=(0061)file:///C:/Users/abdulrahman/Downloads/AlMajlis_Report_1.html -->
+<html lang="ar" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المجلس — التقرير التنفيذي</title>
+<link href="./المجلس — التقرير التنفيذي_files/css2" rel="stylesheet">
+<script src="./المجلس — التقرير التنفيذي_files/chart.umd.min.js.download"></script>
+<style>
+:root {
+  --gold:#C9A84C; --gold-l:#E8C97A; --gold-d:#8B6914;
+  --dark:#090909; --dark2:#111; --card:#141414; --card2:#1A1A1A;
+  --sand:#F5EDD6; --tp:#EDE0C4; --ts:#A89268; --tm:#5E5040;
+  --teal:#2A7A6A; --teal-l:#3DA88F;
+  --rose:#7A2A2A; --rose-l:#C07070;
+  --blue:#2A4E7A; --blue-l:#6899C9;
+  --b:rgba(201,168,76,.12); --bs:rgba(201,168,76,.3);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--dark);color:var(--tp);font-family:'Tajawal','Cairo',sans-serif;direction:rtl;overflow-x:hidden;line-height:1.6;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(9,9,9,.95);backdrop-filter:blur(24px);border-bottom:1px solid var(--b);height:58px;display:flex;align-items:center;padding:0 48px;justify-content:space-between;}
+.nb{display:flex;align-items:center;gap:10px;}
+.ngem{width:30px;height:30px;background:linear-gradient(135deg,var(--gold),var(--gold-d));clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);}
+.nbt{font-size:13px;font-weight:700;color:var(--gold);letter-spacing:.08em;}
+.nl{display:flex;gap:3px;}
+.nl a{font-size:11px;font-weight:600;color:var(--tm);text-decoration:none;padding:5px 11px;border-radius:5px;transition:all .2s;cursor:pointer;letter-spacing:.04em;}
+.nl a:hover,.nl a.active{color:var(--gold);background:rgba(201,168,76,.08);}
+
+/* COVER */
+#cover{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;text-align:center;padding:80px 40px 60px;}
+.cov-atm{position:absolute;inset:0;pointer-events:none;}
+.cg{position:absolute;border-radius:50%;filter:blur(130px);}
+.cg1{width:700px;height:380px;top:5%;left:50%;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(201,168,76,.09) 0%,transparent 70%);}
+.cg2{width:280px;height:280px;bottom:20%;right:8%;background:radial-gradient(ellipse,rgba(42,122,106,.06) 0%,transparent 70%);}
+.cg3{width:220px;height:220px;top:25%;left:5%;background:radial-gradient(ellipse,rgba(122,42,42,.05) 0%,transparent 70%);}
+.cgrid{position:absolute;inset:0;background-image:linear-gradient(rgba(201,168,76,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,.03) 1px,transparent 1px);background-size:52px 52px;}
+.cfade{position:absolute;bottom:0;left:0;right:0;height:180px;background:linear-gradient(to bottom,transparent,var(--dark));}
+.cbody{position:relative;z-index:2;max-width:880px;}
+.ceye{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--bs);background:rgba(201,168,76,.06);border-radius:100px;padding:7px 20px;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:34px;}
+.edot{width:5px;height:5px;background:var(--gold);border-radius:50%;animation:blink 2s ease-in-out infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+.ch1{font-family:'Cairo',sans-serif;font-size:clamp(56px,9vw,108px);font-weight:900;line-height:.95;background:linear-gradient(160deg,var(--sand) 0%,var(--gold) 45%,var(--gold-d) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:18px;}
+.csub{font-size:17px;color:var(--ts);font-weight:400;letter-spacing:.06em;margin-bottom:52px;}
+.ckpis{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--bs);border-radius:14px;overflow:hidden;margin-bottom:32px;background:var(--b);gap:1px;}
+.ck{background:var(--card);padding:26px 16px;text-align:center;}
+.ckv{font-family:'Cairo',sans-serif;font-size:34px;font-weight:900;color:var(--gold);line-height:1;display:block;margin-bottom:6px;}
+.ckl{font-size:11px;color:var(--tm);font-weight:600;letter-spacing:.08em;}
+.cper{font-size:12px;color:var(--tm);letter-spacing:.1em;}
+.cscroll{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;}
+.csl{width:1px;height:44px;background:linear-gradient(to bottom,transparent,var(--gold));animation:scrl 2.2s ease-in-out infinite;}
+@keyframes scrl{0%{transform:scaleY(0);transform-origin:top}49%{transform:scaleY(1);transform-origin:top}50%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* SECTIONS */
+section{padding:88px 60px 56px;}
+section:nth-child(even){background:var(--dark2);}
+.stag{font-size:10px;font-weight:800;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);opacity:.75;margin-bottom:10px;}
+.sh2{font-family:'Cairo',sans-serif;font-size:clamp(28px,4vw,46px);font-weight:900;color:var(--tp);line-height:1.1;margin-bottom:14px;}
+.srule{width:48px;height:2px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:1px;margin-bottom:42px;}
+
+/* CARDS */
+.card{background:var(--card);border:1px solid var(--b);border-radius:14px;padding:26px;position:relative;overflow:hidden;transition:border-color .25s,transform .25s;}
+.card:hover{border-color:var(--bs);transform:translateY(-2px);}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:1.5px;background:linear-gradient(90deg,var(--gold),transparent);}
+.card.teal::before{background:linear-gradient(90deg,var(--teal-l),transparent);}
+.card.rose::before{background:linear-gradient(90deg,var(--rose-l),transparent);}
+.card.blue::before{background:linear-gradient(90deg,var(--blue-l),transparent);}
+.clbl{font-size:11px;color:var(--tm);font-weight:600;letter-spacing:.1em;margin-bottom:8px;}
+.cval{font-family:'Cairo',sans-serif;font-size:40px;font-weight:900;color:var(--gold);line-height:1;margin-bottom:6px;}
+.card.teal .cval{color:var(--teal-l);}
+.card.rose .cval{color:var(--rose-l);}
+.card.blue .cval{color:var(--blue-l);}
+.cdesc{font-size:12px;color:var(--ts);}
+.badge{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:700;padding:3px 8px;border-radius:4px;margin-top:10px;}
+.badge.up{background:rgba(42,122,106,.15);color:var(--teal-l);}
+.badge.dn{background:rgba(122,42,42,.15);color:var(--rose-l);}
+.badge.nt{background:rgba(201,168,76,.1);color:var(--gold);}
+
+/* GRIDS */
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:18px;}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-bottom:18px;}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin-bottom:18px;}
+.g21{display:grid;grid-template-columns:2fr 1fr;gap:17px;margin-bottom:18px;}
+
+/* CHART BOX */
+.cb{background:var(--card);border:1px solid var(--b);border-radius:14px;padding:26px;}
+.cbh{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:20px;}
+.cbt{font-size:15px;font-weight:700;color:var(--tp);}
+.cbs{font-size:11px;color:var(--tm);margin-top:3px;}
+.cbp{background:rgba(201,168,76,.08);border:1px solid var(--b);border-radius:5px;padding:3px 10px;font-size:10px;color:var(--gold);font-weight:700;}
+canvas{max-height:270px !important;}
+
+/* DONUT */
+.dw{position:relative;width:185px;height:185px;margin:0 auto;}
+.dc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;}
+.dcv{font-family:'Cairo';font-size:26px;font-weight:900;color:var(--gold);line-height:1;}
+.dcl{font-size:9px;color:var(--tm);font-weight:700;margin-top:3px;letter-spacing:.1em;}
+
+/* HEATMAP */
+.hmw{overflow-x:auto;}
+.hmg{display:grid;grid-template-columns:70px repeat(7,1fr);gap:4px;font-size:11px;min-width:480px;}
+.hmh{text-align:center;padding:7px 3px;color:var(--tm);font-weight:700;font-size:10px;letter-spacing:.04em;}
+.hmrl{display:flex;align-items:center;justify-content:flex-end;padding-left:6px;font-size:11px;font-weight:700;color:var(--ts);}
+.hmc{border-radius:7px;padding:13px 3px;text-align:center;font-weight:800;font-size:11px;cursor:default;transition:transform .15s,box-shadow .15s;}
+.hmc:hover{transform:scale(1.1);box-shadow:0 4px 16px rgba(0,0,0,.5);z-index:5;position:relative;}
+
+/* SCORECARD */
+.sc7{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;}
+.sci{background:var(--card);border:1px solid var(--b);border-radius:10px;padding:16px 10px;text-align:center;}
+.scd{font-size:10px;color:var(--tm);font-weight:700;margin-bottom:8px;letter-spacing:.03em;}
+.scv{font-family:'Cairo';font-size:20px;font-weight:900;margin-bottom:10px;}
+.sct{height:3px;background:rgba(255,255,255,.05);border-radius:2px;overflow:hidden;}
+.scf{height:100%;border-radius:2px;}
+
+/* INSIGHTS */
+.ic{background:var(--card);border:1px solid var(--b);border-radius:12px;padding:22px;}
+.ico{font-size:26px;margin-bottom:12px;display:block;}
+.ict{font-size:14px;font-weight:700;color:var(--tp);margin-bottom:8px;}
+.icb{font-size:13px;color:var(--ts);line-height:1.75;}
+
+/* RECO */
+.rc{background:var(--card);border:1px solid var(--b);border-radius:12px;padding:19px 22px;display:flex;gap:15px;align-items:flex-start;transition:border-color .2s;margin-bottom:11px;}
+.rc:hover{border-color:var(--bs);}
+.rcn{min-width:33px;height:33px;border-radius:7px;background:linear-gradient(135deg,var(--gold-d),var(--gold));display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;color:var(--dark);}
+.rct{font-size:14px;font-weight:700;color:var(--tp);margin-bottom:4px;}
+.rcd{font-size:13px;color:var(--ts);line-height:1.7;}
+
+/* TABLE */
+.dt{width:100%;border-collapse:collapse;font-size:13px;}
+.dt th{padding:12px 16px;text-align:right;border-bottom:1px solid var(--b);font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--tm);}
+.dt td{padding:13px 16px;border-bottom:1px solid rgba(201,168,76,.04);color:var(--tp);}
+.dt tr:hover td{background:rgba(201,168,76,.025);}
+.tdg{font-family:'Cairo';font-weight:700;color:var(--gold);}
+.tdr{background:rgba(201,168,76,.04) !important;}
+
+/* FOOTER */
+footer{background:var(--dark2);border-top:1px solid var(--b);padding:30px 60px;display:flex;justify-content:space-between;align-items:center;}
+.fl{font-size:15px;font-weight:700;color:var(--gold);}
+.fr{font-size:11px;color:var(--tm);text-align:left;line-height:1.7;}
+
+/* LEGEND ROW */
+.leg{display:flex;flex-direction:column;gap:7px;font-size:12px;margin-top:16px;}
+.lrow{display:flex;justify-content:space-between;align-items:center;}
+.ldot{width:9px;height:9px;border-radius:2px;display:inline-block;flex-shrink:0;}
+
+@media(max-width:900px){
+  section{padding:76px 18px 36px;}
+  .g4,.g3{grid-template-columns:repeat(2,1fr);}
+  .g2,.g21{grid-template-columns:1fr;}
+  .ckpis{grid-template-columns:repeat(2,1fr);}
+  .sc7{grid-template-columns:repeat(4,1fr);}
+  .nl{display:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nb">
+    <div class="ngem"></div>
+    <span class="nbt">المجلس — الطريف</span>
+  </div>
+  <div class="nl">
+    <a href="file:///C:/Users/abdulrahman/Downloads/AlMajlis_Report_1.html#cover" class="active" onclick="go(&#39;cover&#39;)">الغلاف</a>
+    <a href="file:///C:/Users/abdulrahman/Downloads/AlMajlis_Report_1.html#summary" onclick="go(&#39;summary&#39;)">الملخص</a>
+    <a href="file:///C:/Users/abdulrahman/Downloads/AlMajlis_Report_1.html#kpis" onclick="go(&#39;kpis&#39;)">المؤشرات</a>
+    <a href="file:///C:/Users/abdulrahman/Downloads/AlMajlis_Report_1.html#trends" onclick="go(&#39;trends&#39;)">الاتجاهات</a>
+    <a href="file:///C:/Users/abdulrahman/Downloads/AlMajlis_Report_1.html#analysis" onclick="go(&#39;analysis&#39;)">التحليل</a>
+    <a href="file:///C:/Users/abdulrahman/Downloads/AlMajlis_Report_1.html#insights" onclick="go(&#39;insights&#39;)">الرؤى</a>
+    <a href="file:///C:/Users/abdulrahman/Downloads/AlMajlis_Report_1.html#recommendations" onclick="go(&#39;recommendations&#39;)">التوصيات</a>
+  </div>
+</nav>
+
+<!-- ══════════════════════ COVER ══════════════════════ -->
+<section id="cover" style="padding:0;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;">
+  <div class="cov-atm">
+    <div class="cg cg1"></div><div class="cg cg2"></div><div class="cg cg3"></div>
+  </div>
+  <div class="cgrid"></div><div class="cfade"></div>
+  <div class="cbody">
+    <div class="ceye"><span class="edot"></span>تقرير تنفيذي — تحليل الزوار</div>
+    <h1 class="ch1">المجلس</h1>
+    <p class="csub">الطريف التاريخي &nbsp;⬥&nbsp; نوفمبر ٢٠٢٥ — مارس ٢٠٢٦</p>
+    <div class="ckpis">
+      <div class="ck"><span class="ckv">121,448</span><span class="ckl">إجمالي الزوار</span></div>
+      <div class="ck"><span class="ckv">118</span><span class="ckl">يوم تشغيل</span></div>
+      <div class="ck"><span class="ckv">1,029</span><span class="ckl">متوسط يومي</span></div>
+      <div class="ck"><span class="ckv">2,749</span><span class="ckl">ذروة يومية</span></div>
+    </div>
+    <p class="cper">٢٠ نوفمبر ٢٠٢٥ — ٢٣ مارس ٢٠٢٦ &nbsp;|&nbsp; للتداول الداخلي</p>
+  </div>
+  <div class="cscroll" onclick="go(&#39;summary&#39;)"><div class="csl"></div></div>
+</section>
+
+<!-- ══════════════════════ SUMMARY ══════════════════════ -->
+<section id="summary">
+  <div class="stag">٠١ — الملخص التنفيذي</div>
+  <h2 class="sh2">نظرة شاملة على المجلس</h2>
+  <div class="srule"></div>
+
+  <div class="g21" style="align-items:start;">
+    <div>
+      <p style="font-size:15px;color:var(--ts);line-height:2.1;margin-bottom:18px;">
+        استقطب <strong style="color:var(--gold)">المجلس</strong> في الطريف ما مجموعه
+        <strong style="color:var(--gold)">121,448 زائرًا</strong> خلال <strong style="color:var(--gold)">118 يومًا</strong> تشغيليًا من نوفمبر ٢٠٢٥ حتى مارس ٢٠٢٦، بمتوسط يومي بلغ <strong style="color:var(--gold)">1,029 زائرًا</strong>.
+      </p>
+      <p style="font-size:15px;color:var(--ts);line-height:2.1;margin-bottom:18px;">
+        هيمن <strong style="color:var(--gold)">ديسمبر</strong> على المشهد الكمي بـ <strong style="color:var(--gold)">48,286 زائرًا</strong> (39.7% من الإجمالي)، في حين سجّل <strong style="color:var(--gold)">نوفمبر</strong> أعلى كثافة يومية رغم قصر مدته (11 يومًا فقط) بمتوسط <strong style="color:var(--gold)">1,189 زائرًا/يوم</strong>. أما <strong style="color:var(--gold)">يناير</strong> فقد حقق ثاني أعلى كتلة زوار بـ <strong style="color:var(--gold)">43,522 زائرًا</strong>.
+      </p>
+      <p style="font-size:15px;color:var(--ts);line-height:2.1;">
+        جاء <strong style="color:var(--gold)">السبت والجمعة</strong> في صدارة أيام الإقبال باستمرار، فيما شهدت فبراير ومارس تراجعًا تدريجيًا مع ظهور انتعاش لافت في أواخر مارس يُشير إلى طلب موسمي ربيعي قابل للاستثمار.
+      </p>
+      <div class="g2" style="margin-top:22px;">
+        <div class="card">
+          <div class="clbl">ذروة الحضور</div>
+          <div class="cval" style="font-size:30px;">2,749</div>
+          <div class="cdesc">١٠ يناير ٢٠٢٦ — السبت</div>
+          <span class="badge nt">أعلى يوم مسجّل</span>
+        </div>
+        <div class="card rose">
+          <div class="clbl">أدنى حضور</div>
+          <div class="cval" style="font-size:30px;">15</div>
+          <div class="cdesc">١٨ مارس ٢٠٢٦ — الأربعاء</div>
+          <span class="badge dn">نهاية الموسم</span>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="cb">
+        <div class="cbh">
+          <div><div class="cbt">التوزيع الشهري</div><div class="cbs">نسبة كل شهر من ١٢١,٤٤٨</div></div>
+        </div>
+        <div class="dw" style="margin-bottom:18px;">
+          <canvas id="donut" width="370" height="370" style="display: block; box-sizing: border-box; height: 185px; width: 185px;"></canvas>
+          <div class="dc"><span class="dcv">121K</span><span class="dcl">إجمالي الزوار</span></div>
+        </div>
+        <div class="leg">
+          <div class="lrow">
+            <span style="display:flex;align-items:center;gap:6px;color:var(--ts);"><span class="ldot" style="background:#C9A84C;"></span>ديسمبر</span>
+            <span class="tdg">48,286 <span style="font-size:10px;color:var(--tm);">(39.7%)</span></span>
+          </div>
+          <div class="lrow">
+            <span style="display:flex;align-items:center;gap:6px;color:var(--ts);"><span class="ldot" style="background:#8B6914;"></span>يناير</span>
+            <span class="tdg">43,522 <span style="font-size:10px;color:var(--tm);">(35.8%)</span></span>
+          </div>
+          <div class="lrow">
+            <span style="display:flex;align-items:center;gap:6px;color:var(--ts);"><span class="ldot" style="background:#2A7A6A;"></span>نوفمبر</span>
+            <span style="font-family:&#39;Cairo&#39;;font-weight:700;color:var(--teal-l);">13,082 <span style="font-size:10px;color:var(--tm);">(10.8%)</span></span>
+          </div>
+          <div class="lrow">
+            <span style="display:flex;align-items:center;gap:6px;color:var(--ts);"><span class="ldot" style="background:#2A4E7A;"></span>فبراير</span>
+            <span style="font-family:&#39;Cairo&#39;;font-weight:700;color:var(--blue-l);">10,886 <span style="font-size:10px;color:var(--tm);">(9.0%)</span></span>
+          </div>
+          <div class="lrow">
+            <span style="display:flex;align-items:center;gap:6px;color:var(--ts);"><span class="ldot" style="background:#4A3A1A;"></span>مارس</span>
+            <span style="font-family:&#39;Cairo&#39;;font-weight:700;color:var(--ts);">5,672 <span style="font-size:10px;color:var(--tm);">(4.7%)</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ KPIs ══════════════════════ -->
+<section id="kpis">
+  <div class="stag">٠٢ — مؤشرات الأداء الرئيسية</div>
+  <h2 class="sh2">لوحة القيادة التنفيذية</h2>
+  <div class="srule"></div>
+
+  <div class="g4">
+    <div class="card">
+      <div class="clbl">إجمالي الزوار</div>
+      <div class="cval">121,448</div>
+      <div class="cdesc">خلال ١١٨ يومًا تشغيليًا</div>
+      <span class="badge nt">نوفمبر ٢٠٢٥ – مارس ٢٠٢٦</span>
+    </div>
+    <div class="card teal">
+      <div class="clbl">المتوسط اليومي</div>
+      <div class="cval">1,029</div>
+      <div class="cdesc">زائرًا في اليوم الواحد</div>
+      <span class="badge up">معدل كثيف</span>
+    </div>
+    <div class="card rose">
+      <div class="clbl">أعلى يوم</div>
+      <div class="cval">2,749</div>
+      <div class="cdesc">١٠ يناير ٢٠٢٦ — السبت</div>
+      <span class="badge up">↑ ×2.7 فوق المتوسط</span>
+    </div>
+    <div class="card blue">
+      <div class="clbl">أعلى متوسط يومي أسبوعي</div>
+      <div class="cval">1,053</div>
+      <div class="cdesc">يوم السبت — عبر كل الفعالية</div>
+      <span class="badge up">الأعلى في الأسبوع</span>
+    </div>
+  </div>
+
+  <div class="g4">
+    <div class="card">
+      <div class="clbl">أعلى شهر — كمية</div>
+      <div class="cval" style="font-size:30px;">48,286</div>
+      <div class="cdesc">ديسمبر ٢٠٢٥ — ٣٩.٧%</div>
+      <span class="badge nt">٣١ يومًا تشغيليًا</span>
+    </div>
+    <div class="card teal">
+      <div class="clbl">أعلى متوسط يومي شهري</div>
+      <div class="cval" style="font-size:30px;">1,403</div>
+      <div class="cdesc">يناير ٢٠٢٦ — ٣١ يومًا</div>
+      <span class="badge up">↑ أعلى كثافة شهرية</span>
+    </div>
+    <div class="card rose">
+      <div class="clbl">أدنى حضور مسجّل</div>
+      <div class="cval" style="font-size:30px;">15</div>
+      <div class="cdesc">١٨ مارس ٢٠٢٦ — الأربعاء</div>
+      <span class="badge dn">مرحلة إغلاق الموسم</span>
+    </div>
+    <div class="card blue">
+      <div class="clbl">نسبة الذروة / الأدنى</div>
+      <div class="cval" style="font-size:30px;">183×</div>
+      <div class="cdesc">تقلب تشغيلي موسمي عالٍ</div>
+      <span class="badge nt">يستدعي التخطيط</span>
+    </div>
+  </div>
+
+  <!-- Scorecard -->
+  <div class="cb" style="margin-top:4px;">
+    <div class="cbh">
+      <div><div class="cbt">بطاقة أداء أيام الأسبوع</div><div class="cbs">متوسط الزوار لكل يوم مقارنةً بالمتوسط اليومي العام (1,029)</div></div>
+      <div class="cbp">متوسط عام: 1,029</div>
+    </div>
+    <div class="sc7">
+      <div class="sci">
+        <div class="scd">السبت</div>
+        <div class="scv" style="color:#C9A84C;">1,053</div>
+        <div class="sct"><div class="scf" style="width:100%;background:linear-gradient(90deg,#8B6914,#C9A84C);"></div></div>
+      </div>
+      <div class="sci">
+        <div class="scd">الجمعة</div>
+        <div class="scv" style="color:#E8C97A;">1,035</div>
+        <div class="sct"><div class="scf" style="width:98%;background:linear-gradient(90deg,#8B6914,#C9A84C);"></div></div>
+      </div>
+      <div class="sci">
+        <div class="scd">الخميس</div>
+        <div class="scv" style="color:#3DA88F;">681</div>
+        <div class="sct"><div class="scf" style="width:65%;background:linear-gradient(90deg,#2A7A6A,#3DA88F);"></div></div>
+      </div>
+      <div class="sci">
+        <div class="scd">الأربعاء</div>
+        <div class="scv" style="color:#6899C9;">581</div>
+        <div class="sct"><div class="scf" style="width:55%;background:linear-gradient(90deg,#2A4E7A,#6899C9);"></div></div>
+      </div>
+      <div class="sci">
+        <div class="scd">الاثنين</div>
+        <div class="scv" style="color:#6899C9;">564</div>
+        <div class="sct"><div class="scf" style="width:54%;background:linear-gradient(90deg,#2A4E7A,#6899C9);"></div></div>
+      </div>
+      <div class="sci">
+        <div class="scd">الأحد</div>
+        <div class="scv" style="color:#C07070;">503</div>
+        <div class="sct"><div class="scf" style="width:48%;background:linear-gradient(90deg,#7A2A2A,#C07070);"></div></div>
+      </div>
+      <div class="sci">
+        <div class="scd">الثلاثاء</div>
+        <div class="scv" style="color:#C07070;">465</div>
+        <div class="sct"><div class="scf" style="width:44%;background:linear-gradient(90deg,#7A2A2A,#C07070);"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ TRENDS ══════════════════════ -->
+<section id="trends">
+  <div class="stag">٠٣ — اتجاهات الزيارة</div>
+  <h2 class="sh2">منحنى الأداء الزمني</h2>
+  <div class="srule"></div>
+
+  <div class="cb" style="margin-bottom:18px;">
+    <div class="cbh">
+      <div><div class="cbt">تدفق زوار المجلس يوميًا</div><div class="cbs">١١٨ يوم تشغيل · نقاط الذروة مُبرَّزة بالذهبي</div></div>
+      <div class="cbp">عرض كامل</div>
+    </div>
+    <canvas id="mainLine" style="max-height: 310px !important; display: block; box-sizing: border-box; height: 310px; width: 1251px;" width="2502" height="620"></canvas>
+  </div>
+
+  <div class="g2">
+    <div class="cb">
+      <div class="cbh"><div><div class="cbt">المقارنة الشهرية</div><div class="cbs">الإجمالي والمتوسط اليومي لكل شهر</div></div></div>
+      <canvas id="monthBar" width="1180" height="540" style="display: block; box-sizing: border-box; height: 270px; width: 590px;"></canvas>
+    </div>
+    <div class="cb">
+      <div class="cbh"><div><div class="cbt">متوسط أيام الأسبوع</div><div class="cbs">مقارنةً بالمتوسط العام ١,٠٢٩</div></div></div>
+      <canvas id="dowBar" width="1180" height="540" style="display: block; box-sizing: border-box; height: 270px; width: 590px;"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ ANALYSIS ══════════════════════ -->
+<section id="analysis">
+  <div class="stag">٠٤ — تحليل معمق</div>
+  <h2 class="sh2">خريطة الحرارة والأنماط</h2>
+  <div class="srule"></div>
+
+  <div class="cb" style="margin-bottom:18px;">
+    <div class="cbh">
+      <div><div class="cbt">خريطة الحرارة — الكثافة (الشهر × اليوم)</div><div class="cbs">متوسط الزوار لكل خلية · اللون الأغمق = الأقل</div></div>
+    </div>
+    <div class="hmw" id="hmEl"><div class="hmg"><div></div><div class="hmh">الاثنين</div><div class="hmh">الثلاثاء</div><div class="hmh">الأربعاء</div><div class="hmh">الخميس</div><div class="hmh">الجمعة</div><div class="hmh">السبت</div><div class="hmh">الأحد</div><div class="hmrl">نوفمبر</div><div class="hmc" style="background:rgba(201,168,76,0.994252128824902);color:#0A0A0A;" title="نوفمبر — الاثنين: 1,744">1.7K</div><div class="hmc" style="background:rgba(162,118,28,0.902927537746982);color:#F5EDD6;" title="نوفمبر — الثلاثاء: 899">899</div><div class="hmc" style="background:rgba(201,168,76,0.9863626887846272);color:#0A0A0A;" title="نوفمبر — الأربعاء: 1,629">1.6K</div><div class="hmc" style="background:rgba(201,168,76,0.9556271016696896);color:#0A0A0A;" title="نوفمبر — الخميس: 1,215">1.2K</div><div class="hmc" style="background:rgba(201,168,76,0.9732711997544552);color:#0A0A0A;" title="نوفمبر — الجمعة: 1,446">1.4K</div><div class="hmc" style="background:rgba(162,118,28,0.908452809195336);color:#F5EDD6;" title="نوفمبر — السبت: 944">944</div><div class="hmc" style="background:rgba(162,118,28,0.8903148373867728);color:#F5EDD6;" title="نوفمبر — الأحد: 800">800</div><div class="hmrl">ديسمبر</div><div class="hmc" style="background:rgba(115,80,16,0.854746227967534);color:#E8D9B5;" title="ديسمبر — الاثنين: 537">537</div><div class="hmc" style="background:rgba(115,80,16,0.8484199418549608);color:#E8D9B5;" title="ديسمبر — الثلاثاء: 513">513</div><div class="hmc" style="background:rgba(162,118,28,0.8696319828380851);color:#F5EDD6;" title="ديسمبر — الأربعاء: 649">649</div><div class="hmc" style="background:rgba(162,118,28,0.877116314649465);color:#F5EDD6;" title="ديسمبر — الخميس: 702">702</div><div class="hmc" style="background:rgba(201,168,76,0.9714261762331085);color:#0A0A0A;" title="ديسمبر — الجمعة: 1,421">1.4K</div><div class="hmc" style="background:rgba(201,168,76,0.9789373430455698);color:#0A0A0A;" title="ديسمبر — السبت: 1,524">1.5K</div><div class="hmc" style="background:rgba(115,80,16,0.8084787346637189);color:#E8D9B5;" title="ديسمبر — الأحد: 373">373</div><div class="hmrl">يناير</div><div class="hmc" style="background:rgba(162,118,28,0.8836778766544254);color:#F5EDD6;" title="يناير — الاثنين: 750">750</div><div class="hmc" style="background:rgba(162,118,28,0.883947109444979);color:#F5EDD6;" title="يناير — الثلاثاء: 752">752</div><div class="hmc" style="background:rgba(162,118,28,0.9093015476525337);color:#F5EDD6;" title="يناير — الأربعاء: 951">951</div><div class="hmc" style="background:rgba(162,118,28,0.9192756200544329);color:#F5EDD6;" title="يناير — الخميس: 1,035">1.0K</div><div class="hmc" style="background:rgba(201,168,76,0.9644308308531472);color:#0A0A0A;" title="يناير — الجمعة: 1,328">1.3K</div><div class="hmc" style="background:rgba(201,168,76,0.9876137251904669);color:#0A0A0A;" title="يناير — السبت: 1,647">1.6K</div><div class="hmc" style="background:rgba(162,118,28,0.8775322142167419);color:#F5EDD6;" title="يناير — الأحد: 705">705</div><div class="hmrl">فبراير</div><div class="hmc" style="background:rgba(115,80,16,0.7676650148736961);color:#E8D9B5;" title="فبراير — الاثنين: 251">251</div><div class="hmc" style="background:rgba(115,80,16,0.7801454191985463);color:#E8D9B5;" title="فبراير — الثلاثاء: 286">286</div><div class="hmc" style="background:rgba(115,80,16,0.7780569058444765);color:#E8D9B5;" title="فبراير — الأربعاء: 280">280</div><div class="hmc" style="background:rgba(115,80,16,0.8103165603678569);color:#E8D9B5;" title="فبراير — الخميس: 379">379</div><div class="hmc" style="background:rgba(162,118,28,0.870635844830565);color:#F5EDD6;" title="فبراير — الجمعة: 656">656</div><div class="hmc" style="background:rgba(162,118,28,0.8642428367971253);color:#F5EDD6;" title="فبراير — السبت: 612">612</div><div class="hmc" style="background:rgba(115,80,16,0.8109262548979455);color:#E8D9B5;" title="فبراير — الأحد: 381">381</div><div class="hmrl">مارس</div><div class="hmc" style="background:rgba(115,80,16,0.829731162919185);color:#E8D9B5;" title="مارس — الاثنين: 445">445</div><div class="hmc" style="background:rgba(65,44,10,0.7054529465787659);color:#A89268;" title="مارس — الثلاثاء: 103">103</div><div class="hmc" style="background:rgba(65,44,10,0.6919219583281733);color:#A89268;" title="مارس — الأربعاء: 91">91</div><div class="hmc" style="background:rgba(65,44,10,0.7108797927845232);color:#A89268;" title="مارس — الخميس: 108">108</div><div class="hmc" style="background:rgba(115,80,16,0.7734615004487613);color:#E8D9B5;" title="مارس — الجمعة: 267">267</div><div class="hmc" style="background:rgba(115,80,16,0.8314296523802712);color:#E8D9B5;" title="مارس — السبت: 451">451</div><div class="hmc" style="background:rgba(115,80,16,0.813953365105194);color:#E8D9B5;" title="مارس — الأحد: 391">391</div></div></div>
+    <div style="display:flex;gap:6px;align-items:center;margin-top:14px;font-size:11px;color:var(--tm);">
+      <span>منخفض</span>
+      <div style="display:flex;gap:3px;">
+        <div style="width:20px;height:8px;border-radius:2px;background:rgba(25,16,6,.9);"></div>
+        <div style="width:20px;height:8px;border-radius:2px;background:rgba(80,55,12,.85);"></div>
+        <div style="width:20px;height:8px;border-radius:2px;background:rgba(135,95,18,.9);"></div>
+        <div style="width:20px;height:8px;border-radius:2px;background:rgba(175,128,35,.95);"></div>
+        <div style="width:20px;height:8px;border-radius:2px;background:#C9A84C;"></div>
+      </div>
+      <span>مرتفع</span>
+    </div>
+  </div>
+
+  <div class="g2">
+    <div class="cb">
+      <div class="cbh"><div><div class="cbt">أعلى ١٠ أيام حضورًا</div><div class="cbs">مقارنةً بالمتوسط ١,٠٢٩</div></div></div>
+      <canvas id="top10" width="1180" height="540" style="display: block; box-sizing: border-box; height: 270px; width: 590px;"></canvas>
+    </div>
+    <div class="cb">
+      <div class="cbh"><div><div class="cbt">المتوسط اليومي الشهري</div><div class="cbs">كثافة الزيارة عبر الأشهر</div></div></div>
+      <canvas id="phaseBar" width="1180" height="540" style="display: block; box-sizing: border-box; height: 270px; width: 590px;"></canvas>
+    </div>
+  </div>
+
+  <div class="cb" style="margin-top:0;">
+    <div class="cbh"><div><div class="cbt">المتوسط المتحرك ٧ أيام</div><div class="cbs">يُظهر اتجاه الموسمية بعيدًا عن التذبذب اليومي</div></div></div>
+    <canvas id="maLine" style="max-height: 210px !important; display: block; box-sizing: border-box; height: 210px; width: 1251px;" width="2502" height="420"></canvas>
+  </div>
+</section>
+
+<!-- ══════════════════════ INSIGHTS ══════════════════════ -->
+<section id="insights">
+  <div class="stag">٠٥ — الرؤى التشغيلية</div>
+  <h2 class="sh2">قراءة البيانات</h2>
+  <div class="srule"></div>
+
+  <div class="g3" style="margin-bottom:18px;">
+    <div class="ic">
+      <span class="ico">🗓️</span>
+      <div class="ict">السبت والجمعة — ثنائي الذروة الثابت</div>
+      <div class="icb">يتصدر السبت (1,053) والجمعة (1,035) قائمة أيام الإقبال بفارق واضح عن بقية الأيام. هذا النمط ثابت عبر جميع أشهر الفعالية ويعكس سلوكًا ترفيهيًا/ثقافيًا راسخًا لدى الجمهور السعودي.</div>
+    </div>
+    <div class="ic">
+      <span class="ico">🌟</span>
+      <div class="ict">ديسمبر — الشهر الذهبي</div>
+      <div class="icb">يستأثر ديسمبر بـ 39.7% من إجمالي الزوار رغم أنه 26% من إجمالي أيام التشغيل. هذا التركز الكبير يعكس قوة الموسم السياحي الشتوي وفاعلية الترويج في هذه الفترة.</div>
+    </div>
+    <div class="ic">
+      <span class="ico">🔥</span>
+      <div class="ict">يناير — الكثافة الخفية</div>
+      <div class="icb">رغم أن يناير يأتي ثانيًا في الإجمالي (43,522)، فإن متوسطه اليومي (1,403) يتجاوز ديسمبر (1,557 للأيام المسجّلة)، مما يُشير إلى أن يناير الأكثر كثافة بالنسبة لحجمه.</div>
+    </div>
+    <div class="ic">
+      <span class="ico">📉</span>
+      <div class="ict">فبراير — نقطة الانكسار الموسمي</div>
+      <div class="icb">التراجع من يناير إلى فبراير (من 1,403 إلى 419 متوسطًا يوميًا) يمثل انخفاضًا بنسبة 70%، وهو انقطاع موسمي حاد يستوجب تدخلًا تسويقيًا استباقيًا قبيل مطلع فبراير.</div>
+    </div>
+    <div class="ic">
+      <span class="ico">🌱</span>
+      <div class="ict">انتعاش مارس — فرصة ربيعية</div>
+      <div class="icb">بعد قاع مارس (15 زائرًا في 18 مارس)، قفزت الأرقام إلى 1,161 في 23 مارس — دليل على وجود طلب ربيعي كامن قابل للتفعيل بتمديد الموسم أو برامج مكملة.</div>
+    </div>
+    <div class="ic">
+      <span class="ico">⚠️</span>
+      <div class="ict">الثلاثاء — الحلقة الأضعف</div>
+      <div class="icb">الثلاثاء يُسجل أدنى متوسط أسبوعي (465 زائرًا)، وهو 55% فقط من المتوسط اليومي العام. فرصة لتحفيز الطلب في هذا اليوم بعروض وبرامج موجّهة.</div>
+    </div>
+  </div>
+
+  <!-- Monthly table -->
+  <div class="cb">
+    <div class="cbh"><div><div class="cbt">الأداء الشهري التفصيلي</div><div class="cbs">الأرقام الرسمية من بيانات الفعالية</div></div></div>
+    <table class="dt">
+      <thead>
+        <tr>
+          <th>الشهر</th>
+          <th>أيام التشغيل</th>
+          <th>إجمالي الزوار</th>
+          <th>المتوسط اليومي</th>
+          <th>أعلى يوم</th>
+          <th>الحصة من الكلي</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>نوفمبر ٢٠٢٥</td><td>11</td>
+          <td class="tdg">13,082</td><td class="tdg">1,189</td><td class="tdg">2,086</td>
+          <td><span class="badge nt">10.8%</span></td>
+        </tr>
+        <tr>
+          <td>ديسمبر ٢٠٢٥</td><td>31</td>
+          <td class="tdg">48,286</td><td class="tdg">1,558</td><td class="tdg">2,421</td>
+          <td><span class="badge nt">39.7%</span></td>
+        </tr>
+        <tr>
+          <td>يناير ٢٠٢٦</td><td>31</td>
+          <td class="tdg">43,522</td><td class="tdg">1,404</td><td class="tdg">2,749</td>
+          <td><span class="badge up" style="background:rgba(42,122,106,.12);color:var(--teal-l);">35.8%</span></td>
+        </tr>
+        <tr>
+          <td>فبراير ٢٠٢٦</td><td>26</td>
+          <td style="font-family:&#39;Cairo&#39;;font-weight:700;color:var(--blue-l);">10,886</td>
+          <td style="font-family:&#39;Cairo&#39;;font-weight:700;color:var(--blue-l);">419</td>
+          <td class="tdg">1,236</td>
+          <td><span class="badge" style="background:rgba(42,78,122,.12);color:var(--blue-l);">9.0%</span></td>
+        </tr>
+        <tr>
+          <td>مارس ٢٠٢٦</td><td>19</td>
+          <td style="font-family:&#39;Cairo&#39;;font-weight:700;color:var(--ts);">5,672</td>
+          <td style="font-family:&#39;Cairo&#39;;font-weight:700;color:var(--rose-l);">299</td>
+          <td class="tdg">1,161</td>
+          <td><span class="badge dn">4.7%</span></td>
+        </tr>
+        <tr class="tdr">
+          <td><strong>الإجمالي</strong></td><td><strong>118</strong></td>
+          <td class="tdg"><strong>121,448</strong></td>
+          <td class="tdg"><strong>1,029</strong></td>
+          <td class="tdg"><strong>2,749</strong></td>
+          <td><span class="badge nt">100%</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ══════════════════════ RECOMMENDATIONS ══════════════════════ -->
+<section id="recommendations">
+  <div class="stag">٠٦ — التوصيات الاستراتيجية</div>
+  <h2 class="sh2">خطة العمل المستقبلية</h2>
+  <div class="srule"></div>
+
+  <div class="rc">
+    <div class="rcn">١</div>
+    <div><div class="rct">تكثيف الطاقة التشغيلية في الموسم الذهبي (ديسمبر — يناير)</div>
+    <div class="rcd">يستوعب هذان الشهران 75.5% من إجمالي الزوار (91,808 زائرًا). يُنصح بتعزيز الكوادر التشغيلية والأمنية والخدمية في هذه الفترة، مع التخطيط المسبق لبروتوكولات إدارة الحشود عند مستويات تتجاوز 2,000 زائر/يوم.</div></div>
+  </div>
+  <div class="rc">
+    <div class="rcn">٢</div>
+    <div><div class="rct">برامج استباقية لتجسير فجوة فبراير</div>
+    <div class="rcd">الانخفاض المفاجئ بنسبة 70% في يناير↔فبراير يُشير إلى فجوة ترويجية لا انخفاضًا في الجاذبية. حملات تسويقية في الأسبوعَين الأخيرَين من يناير واستهداف مجموعات وشركات لزيارات فبراير سيُقلص هذا الانقطاع.</div></div>
+  </div>
+  <div class="rc">
+    <div class="rcn">٣</div>
+    <div><div class="rct">تصميم تجربة نهاية الأسبوع بشكل استثنائي</div>
+    <div class="rcd">السبت والجمعة يُشكّلان نحو 30% من أيام التشغيل ويستقطبان حصة الأسد من الزيارات. تجربة موسّعة تشمل برامج مسائية، جولات موجّهة، وعروضًا ثقافية تعكس طابع المجلس التاريخي ستُعمّق الأثر وترفع معدل التوصيات الشفهية.</div></div>
+  </div>
+  <div class="rc">
+    <div class="rcn">٤</div>
+    <div><div class="rct">استثمار الانتعاش الربيعي — تمديد موسمي</div>
+    <div class="rcd">أثبتت أيام 20-23 مارس (متوسط 1,060 زائر/يوم) وجود طلب ربيعي نشط. يُوصى بإطلاق "موسم ربيع الطريف" أو برنامج مكمّل في مارس/أبريل لاستيعاب هذا الطلب غير الموسمي وتحقيق إيرادات إضافية.</div></div>
+  </div>
+  <div class="rc">
+    <div class="rcn">٥</div>
+    <div><div class="rct">تفعيل أيام الثلاثاء والأربعاء بمحتوى حصري</div>
+    <div class="rcd">الثلاثاء والأربعاء يُسجّلان أدنى معدلات إقبال. إطلاق برامج موجّهة كجولات التراث المعمّقة، ورش التصوير، ولقاءات مع المرشدين المتخصصين حصرًا في هذين اليومين سيرفع الإشغال ويوزّع الحمل عن نهاية الأسبوع.</div></div>
+  </div>
+  <div class="rc">
+    <div class="rcn">٦</div>
+    <div><div class="rct">نظام مؤشرات لحظية ومتابعة أسبوعية</div>
+    <div class="rcd">بناء لوحة بيانات آنية تُقارن الأداء الفعلي بالأهداف الأسبوعية والشهرية، مع تقارير تلقائية للإدارة التنفيذية وتنبيهات مبكرة للذرى المتوقعة استنادًا إلى الأنماط التاريخية.</div></div>
+  </div>
+
+  <div class="g4" style="margin-top:24px;">
+    <div class="cb" style="text-align:center;">
+      <div style="font-size:10px;color:var(--tm);margin-bottom:8px;letter-spacing:.1em;">أعلى شهر — كمية</div>
+      <div style="font-family:&#39;Cairo&#39;;font-size:26px;font-weight:900;color:var(--gold);">ديسمبر</div>
+      <div style="font-size:12px;color:var(--ts);">48,286 زائرًا</div>
+    </div>
+    <div class="cb" style="text-align:center;">
+      <div style="font-size:10px;color:var(--tm);margin-bottom:8px;letter-spacing:.1em;">أعلى كثافة يومية</div>
+      <div style="font-family:&#39;Cairo&#39;;font-size:26px;font-weight:900;color:var(--gold);">يناير</div>
+      <div style="font-size:12px;color:var(--ts);">متوسط 1,404/يوم</div>
+    </div>
+    <div class="cb" style="text-align:center;">
+      <div style="font-size:10px;color:var(--tm);margin-bottom:8px;letter-spacing:.1em;">أفضل يوم أسبوعي</div>
+      <div style="font-family:&#39;Cairo&#39;;font-size:26px;font-weight:900;color:var(--gold);">السبت</div>
+      <div style="font-size:12px;color:var(--ts);">متوسط 1,053/أسبوع</div>
+    </div>
+    <div class="cb" style="text-align:center;">
+      <div style="font-size:10px;color:var(--tm);margin-bottom:8px;letter-spacing:.1em;">ديسمبر + يناير</div>
+      <div style="font-family:&#39;Cairo&#39;;font-size:26px;font-weight:900;color:var(--gold);">75.5%</div>
+      <div style="font-size:12px;color:var(--ts);">من إجمالي الزوار</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fl">المجلس — الطريف ⬥ التقرير التنفيذي</div>
+  <div class="fr">نوفمبر ٢٠٢٥ — مارس ٢٠٢٦ | إجمالي الزوار: 121,448<br>سري وخاص · للتداول الداخلي فقط</div>
+</footer>
+
+<script>
+// ═══════════════ DATA ═══════════════
+const daily = [
+  {d:'2025-11-20',day:'الخميس',v:344,m:'نوفمبر'},{d:'2025-11-21',day:'الجمعة',v:1610,m:'نوفمبر'},
+  {d:'2025-11-22',day:'السبت',v:893,m:'نوفمبر'},{d:'2025-11-23',day:'الأحد',v:1111,m:'نوفمبر'},
+  {d:'2025-11-24',day:'الاثنين',v:1744,m:'نوفمبر'},{d:'2025-11-25',day:'الثلاثاء',v:899,m:'نوفمبر'},
+  {d:'2025-11-26',day:'الأربعاء',v:1629,m:'نوفمبر'},{d:'2025-11-27',day:'الخميس',v:2086,m:'نوفمبر'},
+  {d:'2025-11-28',day:'الجمعة',v:1282,m:'نوفمبر'},{d:'2025-11-29',day:'السبت',v:995,m:'نوفمبر'},
+  {d:'2025-11-30',day:'الأحد',v:489,m:'نوفمبر'},
+  {d:'2025-12-01',day:'الاثنين',v:686,m:'ديسمبر'},{d:'2025-12-04',day:'الخميس',v:460,m:'ديسمبر'},
+  {d:'2025-12-05',day:'الجمعة',v:1174,m:'ديسمبر'},{d:'2025-12-06',day:'السبت',v:823,m:'ديسمبر'},
+  {d:'2025-12-07',day:'الأحد',v:350,m:'ديسمبر'},{d:'2025-12-08',day:'الاثنين',v:322,m:'ديسمبر'},
+  {d:'2025-12-09',day:'الثلاثاء',v:650,m:'ديسمبر'},{d:'2025-12-11',day:'الخميس',v:1077,m:'ديسمبر'},
+  {d:'2025-12-12',day:'الجمعة',v:1785,m:'ديسمبر'},{d:'2025-12-13',day:'السبت',v:1467,m:'ديسمبر'},
+  {d:'2025-12-14',day:'الأحد',v:253,m:'ديسمبر'},{d:'2025-12-16',day:'الثلاثاء',v:415,m:'ديسمبر'},
+  {d:'2025-12-17',day:'الأربعاء',v:473,m:'ديسمبر'},{d:'2025-12-18',day:'الخميس',v:473,m:'ديسمبر'},
+  {d:'2025-12-19',day:'الجمعة',v:1399,m:'ديسمبر'},{d:'2025-12-20',day:'السبت',v:1383,m:'ديسمبر'},
+  {d:'2025-12-21',day:'الأحد',v:382,m:'ديسمبر'},{d:'2025-12-22',day:'الاثنين',v:436,m:'ديسمبر'},
+  {d:'2025-12-23',day:'الثلاثاء',v:317,m:'ديسمبر'},{d:'2025-12-24',day:'الأربعاء',v:702,m:'ديسمبر'},
+  {d:'2025-12-25',day:'الخميس',v:818,m:'ديسمبر'},{d:'2025-12-26',day:'الجمعة',v:1325,m:'ديسمبر'},
+  {d:'2025-12-27',day:'السبت',v:2421,m:'ديسمبر'},{d:'2025-12-28',day:'الأحد',v:409,m:'ديسمبر'},
+  {d:'2025-12-29',day:'الاثنين',v:704,m:'ديسمبر'},{d:'2025-12-30',day:'الثلاثاء',v:611,m:'ديسمبر'},
+  {d:'2025-12-31',day:'الأربعاء',v:807,m:'ديسمبر'},
+  {d:'2026-01-01',day:'الخميس',v:994,m:'يناير'},{d:'2026-01-02',day:'الجمعة',v:1028,m:'يناير'},
+  {d:'2026-01-03',day:'السبت',v:698,m:'يناير'},{d:'2026-01-04',day:'الأحد',v:652,m:'يناير'},
+  {d:'2026-01-05',day:'الاثنين',v:449,m:'يناير'},{d:'2026-01-06',day:'الثلاثاء',v:559,m:'يناير'},
+  {d:'2026-01-07',day:'الأربعاء',v:729,m:'يناير'},{d:'2026-01-08',day:'الخميس',v:954,m:'يناير'},
+  {d:'2026-01-09',day:'الجمعة',v:1567,m:'يناير'},{d:'2026-01-10',day:'السبت',v:2749,m:'يناير'},
+  {d:'2026-01-11',day:'الأحد',v:1261,m:'يناير'},{d:'2026-01-12',day:'الاثنين',v:1254,m:'يناير'},
+  {d:'2026-01-13',day:'الثلاثاء',v:1258,m:'يناير'},{d:'2026-01-14',day:'الأربعاء',v:1784,m:'يناير'},
+  {d:'2026-01-15',day:'الخميس',v:1714,m:'يناير'},{d:'2026-01-16',day:'الجمعة',v:1600,m:'يناير'},
+  {d:'2026-01-17',day:'السبت',v:1830,m:'يناير'},{d:'2026-01-18',day:'الأحد',v:784,m:'يناير'},
+  {d:'2026-01-19',day:'الاثنين',v:874,m:'يناير'},{d:'2026-01-20',day:'الثلاثاء',v:581,m:'يناير'},
+  {d:'2026-01-21',day:'الأربعاء',v:498,m:'يناير'},{d:'2026-01-22',day:'الخميس',v:688,m:'يناير'},
+  {d:'2026-01-23',day:'الجمعة',v:1071,m:'يناير'},{d:'2026-01-24',day:'السبت',v:1180,m:'يناير'},
+  {d:'2026-01-25',day:'الأحد',v:327,m:'يناير'},{d:'2026-01-26',day:'الاثنين',v:424,m:'يناير'},
+  {d:'2026-01-27',day:'الثلاثاء',v:608,m:'يناير'},{d:'2026-01-28',day:'الأربعاء',v:791,m:'يناير'},
+  {d:'2026-01-29',day:'الخميس',v:824,m:'يناير'},{d:'2026-01-30',day:'الجمعة',v:1374,m:'يناير'},
+  {d:'2026-01-31',day:'السبت',v:778,m:'يناير'},
+  {d:'2026-02-02',day:'الاثنين',v:350,m:'فبراير'},{d:'2026-02-03',day:'الثلاثاء',v:447,m:'فبراير'},
+  {d:'2026-02-04',day:'الأربعاء',v:635,m:'فبراير'},{d:'2026-02-05',day:'الخميس',v:686,m:'فبراير'},
+  {d:'2026-02-06',day:'الجمعة',v:1236,m:'فبراير'},{d:'2026-02-07',day:'السبت',v:1222,m:'فبراير'},
+  {d:'2026-02-08',day:'الأحد',v:365,m:'فبراير'},{d:'2026-02-10',day:'الثلاثاء',v:445,m:'فبراير'},
+  {d:'2026-02-11',day:'الأربعاء',v:287,m:'فبراير'},{d:'2026-02-12',day:'الخميس',v:511,m:'فبراير'},
+  {d:'2026-02-13',day:'الجمعة',v:884,m:'فبراير'},{d:'2026-02-14',day:'السبت',v:804,m:'فبراير'},
+  {d:'2026-02-15',day:'الأحد',v:346,m:'فبراير'},{d:'2026-02-16',day:'الاثنين',v:295,m:'فبراير'},
+  {d:'2026-02-17',day:'الثلاثاء',v:229,m:'فبراير'},{d:'2026-02-18',day:'الأربعاء',v:85,m:'فبراير'},
+  {d:'2026-02-19',day:'الخميس',v:190,m:'فبراير'},{d:'2026-02-20',day:'الجمعة',v:203,m:'فبراير'},
+  {d:'2026-02-21',day:'السبت',v:250,m:'فبراير'},{d:'2026-02-22',day:'الأحد',v:473,m:'فبراير'},
+  {d:'2026-02-23',day:'الاثنين',v:109,m:'فبراير'},{d:'2026-02-24',day:'الثلاثاء',v:122,m:'فبراير'},
+  {d:'2026-02-25',day:'الأربعاء',v:112,m:'فبراير'},{d:'2026-02-26',day:'الخميس',v:129,m:'فبراير'},
+  {d:'2026-02-27',day:'الجمعة',v:301,m:'فبراير'},{d:'2026-02-28',day:'السبت',v:170,m:'فبراير'},
+  {d:'2026-03-01',day:'الأحد',v:91,m:'مارس'},{d:'2026-03-02',day:'الاثنين',v:110,m:'مارس'},
+  {d:'2026-03-03',day:'الثلاثاء',v:56,m:'مارس'},{d:'2026-03-04',day:'الأربعاء',v:114,m:'مارس'},
+  {d:'2026-03-05',day:'الخميس',v:138,m:'مارس'},{d:'2026-03-06',day:'الجمعة',v:182,m:'مارس'},
+  {d:'2026-03-07',day:'السبت',v:123,m:'مارس'},{d:'2026-03-08',day:'الأحد',v:119,m:'مارس'},
+  {d:'2026-03-09',day:'الاثنين',v:62,m:'مارس'},{d:'2026-03-10',day:'الثلاثاء',v:114,m:'مارس'},
+  {d:'2026-03-11',day:'الأربعاء',v:63,m:'مارس'},{d:'2026-03-12',day:'الخميس',v:113,m:'مارس'},
+  {d:'2026-03-13',day:'الجمعة',v:218,m:'مارس'},{d:'2026-03-14',day:'السبت',v:130,m:'مارس'},
+  {d:'2026-03-15',day:'الأحد',v:114,m:'مارس'},{d:'2026-03-16',day:'الاثنين',v:54,m:'مارس'},
+  {d:'2026-03-17',day:'الثلاثاء',v:139,m:'مارس'},{d:'2026-03-18',day:'الأربعاء',v:15,m:'مارس'},
+  {d:'2026-03-19',day:'الخميس',v:75,m:'مارس'},{d:'2026-03-20',day:'الجمعة',v:400,m:'مارس'},
+  {d:'2026-03-21',day:'السبت',v:1051,m:'مارس'},{d:'2026-03-22',day:'الأحد',v:1030,m:'مارس'},
+  {d:'2026-03-23',day:'الاثنين',v:1161,m:'مارس'}
+];
+
+// ═══════════════ CHART DEFAULTS ═══════════════
+Chart.defaults.color='#A89268';
+Chart.defaults.font.family="'Tajawal','Cairo',sans-serif";
+Chart.defaults.plugins.legend.labels.usePointStyle=true;
+Chart.defaults.plugins.legend.labels.boxWidth=8;
+const gold='#C9A84C',goldD='#8B6914',tealL='#3DA88F',roseL='#C07070',blueL='#6899C9',dark='#141414';
+const TT={backgroundColor:'#1A1A1A',borderColor:'rgba(201,168,76,.22)',borderWidth:1,titleColor:gold,bodyColor:'#A89268',padding:11,cornerRadius:8};
+
+// ═══════════════ DONUT ═══════════════
+new Chart(document.getElementById('donut'),{
+  type:'doughnut',
+  data:{
+    labels:['ديسمبر','يناير','نوفمبر','فبراير','مارس'],
+    datasets:[{data:[48286,43522,13082,10886,5672],
+      backgroundColor:[gold,goldD,'#2A7A6A','#2A4E7A','#3D2E12'],
+      borderColor:dark,borderWidth:3,hoverOffset:8}]
+  },
+  options:{cutout:'68%',plugins:{legend:{display:false},tooltip:{...TT,callbacks:{label:c=>` ${c.label}: ${c.parsed.toLocaleString()}`}}},animation:{duration:1600,easing:'easeInOutQuart'}}
+});
+
+// ═══════════════ MAIN LINE ═══════════════
+const ctx=document.getElementById('mainLine').getContext('2d');
+const gr=ctx.createLinearGradient(0,0,0,310);
+gr.addColorStop(0,'rgba(201,168,76,.22)');gr.addColorStop(1,'rgba(201,168,76,0)');
+new Chart(ctx,{
+  type:'line',
+  data:{
+    labels:daily.map(d=>d.d.slice(5)),
+    datasets:[{label:'زوار المجلس',data:daily.map(d=>d.v),
+      fill:true,backgroundColor:gr,borderColor:gold,borderWidth:2,
+      pointRadius:daily.map(d=>d.v>1800?6:1),
+      pointBackgroundColor:daily.map(d=>d.v>1800?gold:'transparent'),
+      pointBorderColor:daily.map(d=>d.v>1800?dark:'transparent'),
+      pointBorderWidth:2,tension:0.4}]
+  },
+  options:{responsive:true,plugins:{legend:{display:false},tooltip:{...TT,callbacks:{title:c=>daily[c[0].dataIndex].day+' — '+c[0].label,label:c=>' الزوار: '+c.parsed.y.toLocaleString()}}},
+    scales:{x:{grid:{color:'rgba(201,168,76,.04)'},ticks:{maxTicksLimit:15,font:{size:10}}},
+    y:{grid:{color:'rgba(201,168,76,.07)'},ticks:{callback:v=>v>=1000?(v/1000).toFixed(1)+'K':v}}},
+    animation:{duration:2000,easing:'easeInOutQuart'}}
+});
+
+// ═══════════════ MONTHLY BAR ═══════════════
+new Chart(document.getElementById('monthBar'),{
+  type:'bar',
+  data:{
+    labels:['نوفمبر','ديسمبر','يناير','فبراير','مارس'],
+    datasets:[
+      {label:'إجمالي الزوار',data:[13082,48286,43522,10886,5672],
+       backgroundColor:[goldD,gold,'#2A7A6A','#2A4E7A','#3D2E12'],borderRadius:8,borderSkipped:false},
+      {label:'متوسط يومي',data:[1189,1558,1404,419,299],type:'line',
+       borderColor:'rgba(201,168,76,.5)',borderWidth:2,pointRadius:4,pointBackgroundColor:gold,
+       fill:false,yAxisID:'y1'}
+    ]
+  },
+  options:{responsive:true,plugins:{legend:{position:'bottom',labels:{font:{size:11}}},tooltip:{...TT,callbacks:{label:c=>` ${c.dataset.label}: ${c.parsed.y?.toLocaleString()}`}}},
+    scales:{x:{grid:{display:false}},y:{grid:{color:'rgba(201,168,76,.07)'},ticks:{callback:v=>(v/1000).toFixed(0)+'K'}},y1:{display:false}}}
+});
+
+// ═══════════════ DOW BAR ═══════════════
+const dovV=[1053,1035,681,581,564,503,465],dovL=['السبت','الجمعة','الخميس','الأربعاء','الاثنين','الأحد','الثلاثاء'];
+new Chart(document.getElementById('dowBar'),{
+  type:'bar',
+  data:{labels:dovL,datasets:[
+    {data:dovV,backgroundColor:dovV.map(v=>v>900?'rgba(201,168,76,.9)':v>600?'rgba(42,122,106,.8)':'rgba(122,42,42,.75)'),borderRadius:7,borderSkipped:false},
+    {type:'line',data:Array(7).fill(1029),borderColor:'rgba(201,168,76,.4)',borderDash:[5,5],borderWidth:2,pointRadius:0,fill:false,label:'المتوسط العام'}
+  ]},
+  options:{responsive:true,plugins:{legend:{position:'bottom',labels:{font:{size:11}}},tooltip:{...TT}},
+    scales:{x:{grid:{display:false}},y:{grid:{color:'rgba(201,168,76,.07)'}}}}
+});
+
+// ═══════════════ TOP 10 ═══════════════
+const t10=[...daily].sort((a,b)=>b.v-a.v).slice(0,10);
+new Chart(document.getElementById('top10'),{
+  type:'bar',
+  data:{labels:t10.map(d=>d.d.slice(5)+' '+d.day),
+    datasets:[
+      {label:'الزوار',data:t10.map(d=>d.v),backgroundColor:t10.map((_,i)=>`rgba(201,168,76,${1-i*.08})`),borderRadius:5,borderSkipped:false},
+      {type:'line',label:'المتوسط 1,029',data:t10.map(()=>1029),borderColor:'rgba(192,112,112,.8)',borderDash:[5,5],borderWidth:2,pointRadius:0,fill:false}
+    ]},
+  options:{indexAxis:'y',responsive:true,plugins:{legend:{position:'bottom',labels:{font:{size:10}}},tooltip:{...TT,callbacks:{label:c=>` ${c.parsed.x?.toLocaleString()??c.parsed.y?.toLocaleString()}`}}},
+    scales:{x:{grid:{color:'rgba(201,168,76,.07)'},ticks:{callback:v=>(v/1000).toFixed(1)+'K'}},y:{grid:{display:false},ticks:{font:{size:10}}}}}
+});
+
+// ═══════════════ PHASE BAR ═══════════════
+new Chart(document.getElementById('phaseBar'),{
+  type:'bar',
+  data:{labels:['نوفمبر','ديسمبر','يناير','فبراير','مارس'],
+    datasets:[{label:'متوسط يومي',data:[1189,1558,1404,419,299],
+      backgroundColor:[goldD,gold,'#2A7A6A','#2A4E7A','#3D2E12'],borderRadius:10,borderSkipped:false}]},
+  options:{responsive:true,plugins:{legend:{display:false},tooltip:{...TT,callbacks:{label:c=>` متوسط: ${c.parsed.y.toLocaleString()}`}}},
+    scales:{x:{grid:{display:false}},y:{grid:{color:'rgba(201,168,76,.07)'}}}}
+});
+
+// ═══════════════ MOVING AVERAGE ═══════════════
+function ma(arr,n){return arr.map((_,i)=>i<n-1?null:arr.slice(i-n+1,i+1).reduce((s,x)=>s+x,0)/n);}
+const mv7=ma(daily.map(d=>d.v),7);
+const maCtx=document.getElementById('maLine').getContext('2d');
+const maGr=maCtx.createLinearGradient(0,0,0,210);
+maGr.addColorStop(0,'rgba(42,122,106,.2)');maGr.addColorStop(1,'rgba(42,122,106,0)');
+new Chart(maCtx,{type:'line',
+  data:{labels:daily.map(d=>d.d.slice(5)),datasets:[
+    {label:'يومي',data:daily.map(d=>d.v),borderColor:'rgba(201,168,76,.25)',borderWidth:1,pointRadius:0,fill:false,tension:.3},
+    {label:'متوسط متحرك ٧ أيام',data:mv7,borderColor:tealL,borderWidth:2.5,pointRadius:0,fill:true,backgroundColor:maGr,tension:.4}
+  ]},
+  options:{responsive:true,plugins:{legend:{position:'bottom',labels:{font:{size:11}}},tooltip:{...TT}},
+    scales:{x:{grid:{color:'rgba(201,168,76,.04)'},ticks:{maxTicksLimit:15,font:{size:10}}},
+    y:{grid:{color:'rgba(201,168,76,.07)'},ticks:{callback:v=>v>=1000?(v/1000).toFixed(1)+'K':v}}}}
+});
+
+// ═══════════════ HEATMAP ═══════════════
+const days7=['الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت','الأحد'];
+const months5=['نوفمبر','ديسمبر','يناير','فبراير','مارس'];
+const hmd={
+  'نوفمبر':{'الاثنين':1744,'الثلاثاء':899,'الأربعاء':1629,'الخميس':1215,'الجمعة':1446,'السبت':944,'الأحد':800},
+  'ديسمبر':{'الاثنين':537,'الثلاثاء':513,'الأربعاء':649,'الخميس':702,'الجمعة':1421,'السبت':1524,'الأحد':373},
+  'يناير': {'الاثنين':750,'الثلاثاء':752,'الأربعاء':951,'الخميس':1035,'الجمعة':1328,'السبت':1647,'الأحد':705},
+  'فبراير':{'الاثنين':251,'الثلاثاء':286,'الأربعاء':280,'الخميس':379,'الجمعة':656,'السبت':612,'الأحد':381},
+  'مارس':  {'الاثنين':445,'الثلاثاء':103,'الأربعاء':91,'الخميس':108,'الجمعة':267,'السبت':451,'الأحد':391}
+};
+function hcol(v){
+  const r=Math.pow(v/1830,.55);
+  if(r<.1) return{bg:'rgba(18,12,5,.9)',txt:'#5E5040'};
+  if(r<.28) return{bg:`rgba(65,44,10,${.5+r})`,txt:'#A89268'};
+  if(r<.52) return{bg:`rgba(115,80,16,${.6+r*.5})`,txt:'#E8D9B5'};
+  if(r<.78) return{bg:`rgba(162,118,28,${.7+r*.3})`,txt:'#F5EDD6'};
+  return{bg:`rgba(201,168,76,${.78+r*.22})`,txt:'#0A0A0A'};
+}
+let hm='<div class="hmg">';
+hm+='<div></div>';
+days7.forEach(d=>{hm+=`<div class="hmh">${d}</div>`;});
+months5.forEach(mo=>{
+  hm+=`<div class="hmrl">${mo}</div>`;
+  days7.forEach(d=>{
+    const v=hmd[mo][d]||0;
+    const{bg,txt}=hcol(v);
+    const disp=v>=1000?(v/1000).toFixed(1)+'K':v||'—';
+    hm+=`<div class="hmc" style="background:${bg};color:${txt};" title="${mo} — ${d}: ${v.toLocaleString()}">${disp}</div>`;
+  });
+});
+hm+='</div>';
+document.getElementById('hmEl').innerHTML=hm;
+
+// ═══════════════ NAV ═══════════════
+function go(id){document.getElementById(id)?.scrollIntoView({behavior:'smooth'});}
+window.addEventListener('scroll',()=>{
+  const ids=['cover','summary','kpis','trends','analysis','insights','recommendations'];
+  let cur='cover';
+  ids.forEach(id=>{const el=document.getElementById(id);if(el&&scrollY>=el.offsetTop-80)cur=id;});
+  document.querySelectorAll('.nl a').forEach(a=>{a.classList.toggle('active',a.getAttribute('href')==='#'+cur);});
+},{passive:true});
+</script>
+
+
+</body></html>
